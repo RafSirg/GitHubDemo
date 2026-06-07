@@ -1,1 +1,2 @@
 This is the first line in newfile.txt
+this is the new line after creating the branch
